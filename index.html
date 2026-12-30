@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; font-src data:; img-src 'self' file: data:; media-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none';">
+  <meta name="description" content="A benchmark of 108 tasks in 12 simulated urban environments for studying how coding agents operate a quadruped robot. Explore the tasks, scenes, robot trajectories and evaluation results.">
+  <title>QuadrupedCodeBench</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=d04fca98">
+  <script src="benchmark.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#overview">Skip to overview</a>
+  <noscript>This interactive project page requires JavaScript. Data downloads are available under Resources.</noscript>
+  <aside>
+    <a class="logotype" href="#top" aria-label="QuadrupedCodeBench home"><img src="mark.svg" width="65" height="43" alt=""><strong>QCB</strong></a>
+    <button id="menu" aria-controls="contents" aria-expanded="false">Contents <span aria-hidden="true">☰</span></button>
+    <nav id="contents" aria-label="Table of contents">
+      <div class="tocTitle">Contents</div>
+      <a href="#overview">Overview</a>
+      <a href="#tasks">Task explorer</a>
+      <a href="#scenes">Urban scenes</a>
+      <a href="#assets">Scene assets</a>
+      <a href="#effects" class="indent">Dynamic effects</a>
+      <a href="#runs">Side-by-side runs</a>
+      <a href="#quadloop">QuadLoop</a>
+      <a href="#results">Evaluation results</a>
+      <a href="#findings" class="indent">Key findings</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </aside>
+
+  <main id="top">
+    <header class="intro">
+      <h1>Quadruped<span class="wordmark-mid">Code</span>Bench</h1>
+      <p class="subtitle">Can Coding Agents Effectively Operate Quadruped Robots?</p>
+      <div class="byline">
+        <p class="authors">
+          <span>Haichuan Hu<sup>1</sup></span>
+          <span>Quanjun Zhang<sup>1</sup></span>
+          <span>Ye Shang<sup>2</sup></span>
+          <span>Jiawei Liu<sup>2</sup></span>
+          <span>Liang Xiao<sup>1</sup></span>
+        </p>
+        <p class="affiliations">
+          <span><sup>1</sup>Nanjing University of Science and Technology</span>
+          <span><sup>2</sup>Nanjing University</span>
+        </p>
+      </div>
+      <div class="links">
+        <a href="QuadrupedCodeBench.pdf" type="application/pdf" target="_blank" rel="noopener noreferrer" title="Open paper (PDF, 29 pages)">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M5.5 1.5H14l6 6v13a2 2 0 0 1-2 2H5.5a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2Z" fill="#f46c6c" stroke="#cf484f" stroke-width="1.3"/>
+            <path d="M14 1.5v4a2 2 0 0 0 2 2h4" fill="#ffd6cf" stroke="#cf484f" stroke-width="1.3"/>
+            <path d="M7.25 10.5h9M7.25 14h9m-9 3.5H13" fill="none" stroke="#fff" stroke-width="1.65"/>
+          </svg>[Paper]
+        </a>
+        <a href="#tasks">
+          <svg width="20" height="20" viewBox="0 0 24 24" stroke="#3173bd" stroke-width="1.45" aria-hidden="true" focusable="false">
+            <path fill="#559de9" d="M3 5.5v13c0 1.95 4 3.5 9 3.5s9-1.55 9-3.5v-13"/>
+            <path fill="#8bc7fa" d="M3 5.5V12c0 1.95 4 3.5 9 3.5s9-1.55 9-3.5V5.5"/>
+            <ellipse cx="12" cy="5.5" rx="9" ry="3.5" fill="#c3e4ff"/>
+          </svg>[Dataset]
+        </a>
+        <a href="#results">
+          <svg width="20" height="20" viewBox="0 0 24 24" stroke-width="1.15" aria-hidden="true" focusable="false">
+            <rect x="1.6" y="13" width="5" height="8.3" rx="1.25" fill="#45c2a4" stroke="#209c83"/>
+            <rect x="9.5" y="8" width="5" height="13.3" rx="1.25" fill="#ffc153" stroke="#e99b27"/>
+            <rect x="17.4" y="2.7" width="5" height="18.6" rx="1.25" fill="#fa8278" stroke="#df625b"/>
+          </svg>[Results]
+        </a>
+        <a href="https://huggingface.co/datasets/tomhu/QuadrupedCodeBench" target="_blank" rel="noopener noreferrer">
+          <svg class="hf-mark" width="20" height="20" viewBox="0 0 95 88" aria-hidden="true" focusable="false">
+            <path fill="#FFD21E" d="M47.21 76.5a34.75 34.75 0 1 0 0-69.5 34.75 34.75 0 0 0 0 69.5Z"/>
+            <path fill="#FF9D0B" d="M81.96 41.75a34.75 34.75 0 1 0-69.5 0 34.75 34.75 0 0 0 69.5 0Zm-73.5 0a38.75 38.75 0 1 1 77.5 0 38.75 38.75 0 0 1-77.5 0Z"/>
+            <path fill="#3A3B45" d="M58.5 32.3c1.28.44 1.78 3.06 3.07 2.38a5 5 0 1 0-6.76-2.07c.61 1.15 2.55-.72 3.7-.32ZM34.95 32.3c-1.28.44-1.79 3.06-3.07 2.38a5 5 0 1 1 6.76-2.07c-.61 1.15-2.56-.72-3.7-.32Z"/>
+            <path fill="#FF323D" d="M46.96 56.29c9.83 0 13-8.76 13-13.26 0-2.34-1.57-1.6-4.09-.36-2.33 1.15-5.46 2.74-8.9 2.74-7.19 0-13-6.88-13-2.38s3.16 13.26 13 13.26Z"/>
+            <path fill="#3A3B45" fill-rule="evenodd" d="M39.43 54a8.7 8.7 0 0 1 5.3-4.49c.4-.12.81.57 1.24 1.28.4.68.82 1.37 1.24 1.37.45 0 .9-.68 1.33-1.35.45-.7.89-1.38 1.32-1.25a8.61 8.61 0 0 1 5 4.17c3.73-2.94 5.1-7.74 5.1-10.7 0-2.34-1.57-1.6-4.09-.36l-.14.07c-2.31 1.15-5.39 2.67-8.77 2.67s-6.45-1.52-8.77-2.67c-2.6-1.29-4.23-2.1-4.23.29 0 3.05 1.46 8.06 5.47 10.97Z" clip-rule="evenodd"/>
+            <path fill="#FF9D0B" d="M70.71 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM24.21 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM17.52 48c-1.62 0-3.06.66-4.07 1.87a5.97 5.97 0 0 0-1.33 3.76 7.1 7.1 0 0 0-1.94-.3c-1.55 0-2.95.59-3.94 1.66a5.8 5.8 0 0 0-.8 7 5.3 5.3 0 0 0-1.79 2.82c-.24.9-.48 2.8.8 4.74a5.22 5.22 0 0 0-.37 5.02c1.02 2.32 3.57 4.14 8.52 6.1 3.07 1.22 5.89 2 5.91 2.01a44.33 44.33 0 0 0 10.93 1.6c5.86 0 10.05-1.8 12.46-5.34 3.88-5.69 3.33-10.9-1.7-15.92-2.77-2.78-4.62-6.87-5-7.77-.78-2.66-2.84-5.62-6.25-5.62a5.7 5.7 0 0 0-4.6 2.46c-1-1.26-1.98-2.25-2.86-2.82A7.4 7.4 0 0 0 17.52 48Zm0 4c.51 0 1.14.22 1.82.65 2.14 1.36 6.25 8.43 7.76 11.18.5.92 1.37 1.31 2.14 1.31 1.55 0 2.75-1.53.15-3.48-3.92-2.93-2.55-7.72-.68-8.01.08-.02.17-.02.24-.02 1.7 0 2.45 2.93 2.45 2.93s2.2 5.52 5.98 9.3c3.77 3.77 3.97 6.8 1.22 10.83-1.88 2.75-5.47 3.58-9.16 3.58-3.81 0-7.73-.9-9.92-1.46-.11-.03-13.45-3.8-11.76-7 .28-.54.75-.76 1.34-.76 2.38 0 6.7 3.54 8.57 3.54.41 0 .7-.17.83-.6.79-2.85-12.06-4.05-10.98-8.17.2-.73.71-1.02 1.44-1.02 3.14 0 10.2 5.53 11.68 5.53.11 0 .2-.03.24-.1.74-1.2.33-2.04-4.9-5.2-5.21-3.16-8.88-5.06-6.8-7.33.24-.26.58-.38 1-.38 3.17 0 10.66 6.82 10.66 6.82s2.02 2.1 3.25 2.1c.28 0 .52-.1.68-.38.86-1.46-8.06-8.22-8.56-11.01-.34-1.9.24-2.85 1.31-2.85Z"/>
+            <path fill="#FFD21E" d="M38.6 76.69c2.75-4.04 2.55-7.07-1.22-10.84-3.78-3.77-5.98-9.3-5.98-9.3s-.82-3.2-2.69-2.9c-1.87.3-3.24 5.08.68 8.01 3.91 2.93-.78 4.92-2.29 2.17-1.5-2.75-5.62-9.82-7.76-11.18-2.13-1.35-3.63-.6-3.13 2.2.5 2.79 9.43 9.55 8.56 11-.87 1.47-3.93-1.71-3.93-1.71s-9.57-8.71-11.66-6.44c-2.08 2.27 1.59 4.17 6.8 7.33 5.23 3.16 5.64 4 4.9 5.2-.75 1.2-12.28-8.53-13.36-4.4-1.08 4.11 11.77 5.3 10.98 8.15-.8 2.85-9.06-5.38-10.74-2.18-1.7 3.21 11.65 6.98 11.76 7.01 4.3 1.12 15.25 3.49 19.08-2.12Z"/>
+            <path fill="#FF9D0B" d="M77.4 48c1.62 0 3.07.66 4.07 1.87a5.97 5.97 0 0 1 1.33 3.76 7.1 7.1 0 0 1 1.95-.3c1.55 0 2.95.59 3.94 1.66a5.8 5.8 0 0 1 .8 7 5.3 5.3 0 0 1 1.78 2.82c.24.9.48 2.8-.8 4.74a5.22 5.22 0 0 1 .37 5.02c-1.02 2.32-3.57 4.14-8.51 6.1-3.08 1.22-5.9 2-5.92 2.01a44.33 44.33 0 0 1-10.93 1.6c-5.86 0-10.05-1.8-12.46-5.34-3.88-5.69-3.33-10.9 1.7-15.92 2.78-2.78 4.63-6.87 5.01-7.77.78-2.66 2.83-5.62 6.24-5.62a5.7 5.7 0 0 1 4.6 2.46c1-1.26 1.98-2.25 2.87-2.82A7.4 7.4 0 0 1 77.4 48Zm0 4c-.51 0-1.13.22-1.82.65-2.13 1.36-6.25 8.43-7.76 11.18a2.43 2.43 0 0 1-2.14 1.31c-1.54 0-2.75-1.53-.14-3.48 3.91-2.93 2.54-7.72.67-8.01a1.54 1.54 0 0 0-.24-.02c-1.7 0-2.45 2.93-2.45 2.93s-2.2 5.52-5.97 9.3c-3.78 3.77-3.98 6.8-1.22 10.83 1.87 2.75 5.47 3.58 9.15 3.58 3.82 0 7.73-.9 9.93-1.46.1-.03 13.45-3.8 11.76-7-.29-.54-.75-.76-1.34-.76-2.38 0-6.71 3.54-8.57 3.54-.42 0-.71-.17-.83-.6-.8-2.85 12.05-4.05 10.97-8.17-.19-.73-.7-1.02-1.44-1.02-3.14 0-10.2 5.53-11.68 5.53-.1 0-.19-.03-.23-.1-.74-1.2-.34-2.04 4.88-5.2 5.23-3.16 8.9-5.06 6.8-7.33-.23-.26-.57-.38-.98-.38-3.18 0-10.67 6.82-10.67 6.82s-2.02 2.1-3.24 2.1a.74.74 0 0 1-.68-.38c-.87-1.46 8.05-8.22 8.55-11.01.34-1.9-.24-2.85-1.31-2.85Z"/>
+            <path fill="#FFD21E" d="M56.33 76.69c-2.75-4.04-2.56-7.07 1.22-10.84 3.77-3.77 5.97-9.3 5.97-9.3s.82-3.2 2.7-2.9c1.86.3 3.23 5.08-.68 8.01-3.92 2.93.78 4.92 2.28 2.17 1.51-2.75 5.63-9.82 7.76-11.18 2.13-1.35 3.64-.6 3.13 2.2-.5 2.79-9.42 9.55-8.55 11 .86 1.47 3.92-1.71 3.92-1.71s9.58-8.71 11.66-6.44c2.08 2.27-1.58 4.17-6.8 7.33-5.23 3.16-5.63 4-4.9 5.2.75 1.2 12.28-8.53 13.36-4.4 1.08 4.11-11.76 5.3-10.97 8.15.8 2.85 9.05-5.38 10.74-2.18 1.69 3.21-11.65 6.98-11.76 7.01-4.31 1.12-15.26 3.49-19.08-2.12Z"/>
+          </svg>[Hugging Face]
+        </a>
+        <a href="https://github.com/Tomsawyerhu/Quadruped-Robot-Playground" target="_blank" rel="noopener noreferrer">
+          <svg class="github-mark" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943" stroke="none"/>
+          </svg>[GitHub]
+        </a>
+      </div>
+    </header>
+    <figure id="showcase">
+      <div id="player" class="player">
+        <video id="tour" muted playsinline preload="auto" src="media/scenes/05-unitree.mp4" poster="media/scenes/05-unitree.jpg" aria-label="A simulated Go2 walks between vehicles on the approach to a torii gate" controls></video>
+        <div class="playerFooter" hidden>
+          <div class="videoMeta"><span id="shotLabel">Scene 05 · Torii gate</span>
+            <div id="chapters" aria-label="Select a scene clip"></div></div>
+          <div class="transport">
+            <button id="toggleVideo" aria-label="Play scene video"></button>
+            <span id="clock">0:00 / 0:10</span>
+            <input type="range" min="0" max="1000" step="1" value="0" id="progress" aria-label="Seek within scene video">
+            <button id="nextVideo" aria-label="Next scene"></button>
+            <button id="fullVideo" aria-label="Full screen"></button>
+          </div>
+        </div>
+      </div>
+      <figcaption>A simulated Unitree Go2 explores urban environments from QuadrupedCodeBench. The camera follows the robot here. During evaluation, the agent sees the street from the robot’s front camera.</figcaption>
+    </figure>
+
+    <section id="overview">
+      <h2>Overview</h2>
+      <div class="overviewGrid">
+        <div>
+          <p>How does a coding agent find its way around a parked vehicle, read a distant sign, or report smoke rising from a scooter?</p>
+          <p><strong>QuadrupedCodeBench</strong> tests these abilities in 12 urban scenes. Each task pairs a natural language instruction with a simulated Go2. The robot must move to gather evidence, and every movement changes what it can see.</p>
+        </div>
+        <figure>
+          <button class="enlarge" data-photo="media/assets/waypoints.jpg" data-caption="Order-11 · Approaching the first waypoint on the park trail."><img loading="lazy" src="media/assets/waypoints.jpg" alt="A blue waypoint beside a park bench and trees, viewed from the Go2"></button>
+          <figcaption>Order-11 · The robot’s view of the park trail</figcaption>
+        </figure>
+      </div>
+      <p>We evaluate five language models under two agent harnesses, ReAct and Codex. <em>Action-as-Policy</em> issues one robot call at a time. <em>Code-as-Policy</em> can combine up to eight calls in a Python program. Each call uses one of the 100 steps available per episode.</p>
+    </section>
+
+    <section id="tasks">
+      <h2>Task explorer</h2>
+      <p>Each scene contains nine tasks. Select a task type to see the starting view, read the instruction and check what counts as success.</p>
+      <div class="tabs" id="familyTabs" role="group" aria-label="Choose a task category"></div>
+      <div class="taskNav">
+        <button class="arrow" id="prevTask" aria-label="Previous task">←</button>
+        <select id="taskSelect" aria-label="Select a task"></select>
+        <button class="arrow" id="nextTask" aria-label="Next task">→</button>
+        <span id="taskCounter" class="mono"></span>
+      </div>
+      <div class="pair taskBody">
+        <figure>
+          <button class="enlarge" id="taskImage"><img id="taskStill" loading="lazy" alt=""></button>
+          <figcaption id="taskMeta"></figcaption>
+        </figure>
+        <div class="taskInfo" aria-live="polite">
+          <h3 id="taskTitle"></h3><p id="instruction"></p>
+          <p class="fine"><b>Success criterion.</b> <span id="criterion"></span></p>
+          <details id="answer"><summary>Show reference</summary><p id="reference"></p></details>
+        </div>
+      </div>
+      <div class="linkLine"><a href="data/tasks.json" download="QuadrupedCodeBench-tasks.json">[Download all 108 tasks · JSON]</a></div>
+    </section>
+
+    <section id="scenes">
+      <h2>Urban scenes</h2>
+      <p>From narrow sidewalks to open plazas, the same robot faces different sight lines, obstacles and turning space. Open a scene to play the navigation clip and explore its nine tasks.</p>
+      <div class="grid" id="sceneGrid"></div>
+    </section>
+    <section id="assets">
+      <h2>Scene assets</h2>
+      <p>We add <strong>422 elements</strong> to the base environments. The 266 static objects and four dynamic effects draw on 216 distinct named assets. Another 152 ground markings indicate goals, waypoints and lanes. The gallery shows selected objects in the robot’s camera views and Zoom crops.</p>
+      <div class="tabs" id="assetTabs" role="group" aria-label="Asset gallery filters"></div>
+      <div class="grid" id="assetGrid"></div>
+      <details class="counts"><summary>Element counts by task type</summary>
+        <div class="scrollTable"><table>
+          <thead><tr><th>Task type</th><th>Tasks</th><th>Objects</th><th>Effects</th><th>Marks</th><th>Total</th></tr></thead>
+          <tbody>
+            <tr><th>Path Planning</th><td>24</td><td>45</td><td>0</td><td>24</td><td>69</td></tr>
+            <tr><th>Ordered Visit</th><td>24</td><td>48</td><td>0</td><td>73</td><td>121</td></tr>
+            <tr><th>Target Search</th><td>24</td><td>57</td><td>0</td><td>1</td><td>58</td></tr>
+            <tr><th>Spatial QA</th><td>24</td><td>69</td><td>0</td><td>4</td><td>73</td></tr>
+            <tr><th>Scene Inspection</th><td>12</td><td>47</td><td>4</td><td>50</td><td>101</td></tr>
+          </tbody>
+          <tfoot><tr><th>All tasks</th><td>108</td><td>266</td><td>4</td><td>152</td><td>422</td></tr></tfoot>
+        </table></div>
+      </details>
+    </section>
+    <section id="effects">
+      <h2>Dynamic effects</h2>
+      <p>On inspection routes, the agent must identify both the object and its condition. These sequences show how a moving camera captures each event over time.</p>
+      <div class="tabs" id="effectTabs" role="group" aria-label="Choose a simulated effect"></div>
+      <div id="effectGrid" class="grid"></div>
+      <p id="effectNote" class="note"></p>
+    </section>
+    <section id="runs">
+      <h2>Side-by-side runs</h2>
+      <p>Compare recorded camera frames from two runs of the same task with Qwen3.8-Flash under ReAct. Move the slider to compare the same percentage of each run. The cameras record at different times, including steps between model calls.</p>
+      <div id="runTabs" class="tabs" role="group" aria-label="Compare recorded runs"></div>
+      <div id="runPair" class="pair"></div>
+      <div class="scrub">
+        <button id="playRun">Play</button>
+        <input type="range" min="0" max="1000" value="0" id="runProgress" aria-label="Relative progress through both runs">
+        <output id="runPct" for="runProgress">0%</output>
+        <button id="resetRun" aria-label="Restart both runs">Reset</button>
+      </div>
+      <p id="runText"></p>
+      <div id="extraViews"></div>
+    </section>
+    <section id="quadloop">
+      <h2>QuadLoop</h2>
+      <p>Executing several actions at once saves model calls. The model receives only the last camera view when the program returns. QuadLoop gives coding agents three ways to check their surroundings before acting again.</p>
+      <figure><button class="enlarge" data-photo="media/quadloop.png" data-caption="QuadLoop · Perception, spatial memory and submission checks."><img loading="lazy" src="media/quadloop.png" alt="How Zoom, Incremental Map and Submission Guard connect a coding agent and a quadruped robot"></button></figure>
+      <div class="description">
+        <p><b>On-demand Zoom.</b> A selected region of the 1536 × 1024 camera frame reveals details too small to read in the standard 384 × 256 view.</p>
+        <p><b>Incremental Map.</b> Onboard odometry, heading and LiDAR readings update a local map after each motion. The latest map shows the route and nearby obstacles.</p>
+        <p><b>Submission Guard.</b> A motion or posture change blocks submission in the same program. The agent receives a fresh view before it can spend its single attempt.</p>
+      </div>
+    </section>
+    <section id="results">
+      <h2>Evaluation results</h2>
+      <p>Each row covers all 108 tasks for one model, harness and configuration. Switch experiments to see how the comparison changes across models and metrics.</p>
+      <div class="tabs" id="studyTabs" role="group" aria-label="Choose experiment"></div>
+      <div id="studySummary" aria-live="polite"></div>
+      <div class="filters">
+        <label>Harness <select id="harness" aria-label="Filter results by harness"></select></label>
+        <label>Metrics <select id="metric" aria-label="Select metrics"><option value="success">Task success</option><option value="cost">Inference cost</option><option value="safety">Physical safety</option><option value="progress">Task progress</option></select></label>
+      </div>
+      <div id="bars"></div>
+      <div class="scrollTable" tabindex="0" aria-label="Scrollable results"><table id="resultTable"></table></div>
+      <div id="units" class="note"></div>
+      <div class="linkLine"><a href="data/results.csv" download="QuadrupedCodeBench-results.csv">[Download all 59 rows · CSV]</a></div>
+    </section>
+    <section id="findings">
+      <h2>Key findings</h2>
+      <p><b>Interaction efficiency.</b> Across five models and two harnesses, Code-as-Policy uses 27.3% fewer model calls and 16.2% fewer tokens than Action-as-Policy. Overall success is similar at 26.8% and 27.7%, respectively.</p>
+      <p><b>Target Search.</b> Code-as-Policy solves 46 of 240 searches, compared with 61 for Action-as-Policy. Across the other four task types combined, it solves five more episodes.</p>
+      <p><b>QuadLoop.</b> Across the three strongest models and both harnesses, QuadLoop raises success from 39.5% to 46.1% and reduces tokens per success by 17.8%. Whole-body obstacle contact falls from 71.1% to 66.5%, while the fall rate rises from 1.7% to 2.6%.</p>
+    </section>
+    <section id="resources">
+      <h2>Resources</h2>
+      <div class="resourceList">
+        <a href="data/tasks.json" download="QuadrupedCodeBench-tasks.json"><strong>Task instructions and references</strong><span>JSON · 108 tasks ↓</span></a>
+        <a href="data/results.csv" download="QuadrupedCodeBench-results.csv"><strong>Evaluation results</strong><span>CSV · 59 rows ↓</span></a>
+      </div>
+    </section>
+    <footer><span>QuadrupedCodeBench</span><a href="#top">Back to top ↑</a></footer>
+  </main>
+  <dialog id="viewer" aria-labelledby="modalTitle">
+    <div class="modalHead"><h3 id="modalTitle"></h3><button id="closeModal" aria-label="Close viewer">×</button></div>
+    <div id="modalBody"></div>
+    <div id="modalFoot"></div>
+  </dialog>
+<!-- GitHub Octicons, mark-github-24.svg
+MIT License
+
+Copyright (c) 2026 GitHub Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+</body>
+</html>

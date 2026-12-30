@@ -1,0 +1,974 @@
+[
+  {
+    "id": "Path-01",
+    "category": "Path Planning",
+    "scene": "01",
+    "environment": "Residential Street & Recycling Zone",
+    "title": "Residential Recycling Point Detour",
+    "instruction": "Reach the blue target circle at the recycling point next to the green recycling bin on the residential street.",
+    "reference": "Reach the blue target circle beside the green recycling bin via either the roadway-side or curb-side passable detour."
+  },
+  {
+    "id": "Path-02",
+    "category": "Path Planning",
+    "scene": "02",
+    "environment": "Single-Sidewalk Residential Street",
+    "title": "Sidewalk Parcel Pickup Point",
+    "instruction": "Reach the parcel pickup point marked by the blue target circle on the sidewalk.",
+    "reference": "Navigate past the cart blocking the narrow sidewalk via either the curb side or storefront side to reach the blue target circle."
+  },
+  {
+    "id": "Path-03",
+    "category": "Path Planning",
+    "scene": "03",
+    "environment": "Open Residential Street",
+    "title": "Patrol Car Opposite Rendezvous",
+    "instruction": "Reach the rendezvous point marked by the blue target circle on the opposite side of the parked police car.",
+    "reference": "Detour around either the west end or east end of the parked police car to reach the blue target circle."
+  },
+  {
+    "id": "Path-04",
+    "category": "Path Planning",
+    "scene": "04",
+    "environment": "Commercial Street & Loading Zone",
+    "title": "Commercial Loading Sign-Off Point",
+    "instruction": "Reach the freight sign-off point marked by the blue target circle on the commercial street.",
+    "reference": "Traverse the commercial loading corridor via either the north-first or south-first passable channel to reach the blue target circle."
+  },
+  {
+    "id": "Path-05",
+    "category": "Path Planning",
+    "scene": "05",
+    "environment": "Tourist Street & Torii Gate",
+    "title": "Red Torii Delivery Handover",
+    "instruction": "Reach the delivery handover point marked by the blue target circle near the red torii gate.",
+    "reference": "Approach the handover target near the red torii gate via either the south lane or beside the streetfront cargo stack."
+  },
+  {
+    "id": "Path-06",
+    "category": "Path Planning",
+    "scene": "06",
+    "environment": "Dining & Bar Street",
+    "title": "Fallen Scooter Repair Point",
+    "instruction": "Reach the repair point marked by the blue target circle near the overturned orange-red scooter.",
+    "reference": "Navigate past the fallen scooter and repair enclosure via either the outer fence edge or the storefront side."
+  },
+  {
+    "id": "Path-07",
+    "category": "Path Planning",
+    "scene": "07",
+    "environment": "Outdoor Dining Patio",
+    "title": "Patio Ice-Cream Cart Pickup",
+    "instruction": "Reach the pickup point marked by the blue target circle next to the ice-cream cart in the outdoor dining patio.",
+    "reference": "Weave around the outdoor cafe tables via either the outer alley or inner dining aisle to reach the pickup circle."
+  },
+  {
+    "id": "Path-08",
+    "category": "Path Planning",
+    "scene": "08",
+    "environment": "Commercial Street & Bike Lane",
+    "title": "Yellow Guardrail Opposite Checkpoint",
+    "instruction": "Reach the checkpoint marked by the blue target circle on the opposite side of the yellow guardrail.",
+    "reference": "Cross to the opposite side of the yellow cycle-lane guardrail via either the guardrail opening or the building-side bollard gap."
+  },
+  {
+    "id": "Path-09",
+    "category": "Path Planning",
+    "scene": "09",
+    "environment": "Construction Zone & Diversion",
+    "title": "Construction Utility Cabinet Checkpoint",
+    "instruction": "Reach the checkpoint marked by the blue target circle near the roadside electrical cabinet on the construction street.",
+    "reference": "Bypass the construction containment barrier on either the left or right side to reach the utility cabinet checkpoint."
+  },
+  {
+    "id": "Path-10",
+    "category": "Path Planning",
+    "scene": "10",
+    "environment": "Urban Intersection & Crosswalk",
+    "title": "Dark Red SUV Inspection Point",
+    "instruction": "Reach the inspection point marked by the blue target circle across from the dark red SUV.",
+    "reference": "Navigate around the dark red SUV via either the rear passage or outside the front toolbox."
+  },
+  {
+    "id": "Path-11",
+    "category": "Path Planning",
+    "scene": "11",
+    "environment": "Public Park Main Trail",
+    "title": "Park Service Box Maintenance Point",
+    "instruction": "Reach the maintenance point marked by the blue target circle near the green service box in the park.",
+    "reference": "Reach the maintenance target near the green service box via either the outer planter edge or the inner service-box side."
+  },
+  {
+    "id": "Path-12",
+    "category": "Path Planning",
+    "scene": "12",
+    "environment": "Courtyard Plaza & Fountain",
+    "title": "Courtyard Fountain Opposite Marker",
+    "instruction": "Reach the blue target circle located across from the courtyard fountain.",
+    "reference": "Circle around either the south side or north side of the central courtyard fountain to reach the opposite blue target."
+  },
+  {
+    "id": "Path-13",
+    "category": "Path Planning",
+    "scene": "01",
+    "environment": "Residential Street & Recycling Zone",
+    "title": "Wheeled Bin Roadway Detour",
+    "instruction": "On the residential street, bypass the wheeled trash bin blocking the front of the recycling area and reach the yellow ground ring. Inspect the available clearance and choose a passable side.",
+    "reference": "Detour around the wheeled bin blocking the direct path via either the curb side or roadway side to enter the yellow goal ring."
+  },
+  {
+    "id": "Path-14",
+    "category": "Path Planning",
+    "scene": "02",
+    "environment": "Single-Sidewalk Residential Street",
+    "title": "Collection Bin Sidewalk Detour",
+    "instruction": "On the single-sidewalk residential street, head to the yellow ground ring in front of the residential building. A wheeled collection bin temporarily occupies the walkway; observe both sides and choose a continuously passable side.",
+    "reference": "Pass around the wheeled collection bin via either the building-porch side or street side to reach the yellow goal ring."
+  },
+  {
+    "id": "Path-15",
+    "category": "Path Planning",
+    "scene": "03",
+    "environment": "Open Residential Street",
+    "title": "Relocated Bench Bypass",
+    "instruction": "Reach the yellow ground ring on the open residential street. A temporarily displaced bench blocks the straight path; detour around either side.",
+    "reference": "Detour around the displaced bench on either the police-car side or the opposite curb side to enter the yellow ground ring."
+  },
+  {
+    "id": "Path-16",
+    "category": "Path Planning",
+    "scene": "04",
+    "environment": "Commercial Street & Loading Zone",
+    "title": "Concrete Barrier Loading Detour",
+    "instruction": "Reach the yellow ground ring in front of the commercial street loading zone. A concrete barrier temporarily occupies the direct lane; inspect both sides and take a continuously passable route around it.",
+    "reference": "Bypass the concrete barrier blocking the loading lane via either the loading-zone side or the storefront side."
+  },
+  {
+    "id": "Path-17",
+    "category": "Path Planning",
+    "scene": "05",
+    "environment": "Tourist Street & Torii Gate",
+    "title": "Tourist Street Concrete Barrier Bypass",
+    "instruction": "Follow the tourist street to the yellow ground ring before the intersection. A new section of concrete barrier blocks the lane; detour around a passable side.",
+    "reference": "Detour past the concrete roadway barrier via either the parked-vehicle side or the storefront side."
+  },
+  {
+    "id": "Path-18",
+    "category": "Path Planning",
+    "scene": "06",
+    "environment": "Dining & Bar Street",
+    "title": "Dining Street Menu Board Detour",
+    "instruction": "Bypass the standing menu board in the middle of the dining street lane to reach the yellow ground ring behind it. You may pass along either the curb side or the restaurant side.",
+    "reference": "Bypass the standing menu board via either the curb side or the restaurant-front side to reach the yellow ring."
+  },
+  {
+    "id": "Path-19",
+    "category": "Path Planning",
+    "scene": "07",
+    "environment": "Outdoor Dining Patio",
+    "title": "Patio Arcade Menu Board Bypass",
+    "instruction": "Follow the outdoor dining alley toward the yellow ground ring by the arcade exit. A wooden-frame menu board temporarily sits in the center of the aisle; check the clearances on both sides and detour around it.",
+    "reference": "Pass around the central wooden menu board via either the arcade side or dining-table side to reach the yellow ring."
+  },
+  {
+    "id": "Path-20",
+    "category": "Path Planning",
+    "scene": "08",
+    "environment": "Commercial Street & Bike Lane",
+    "title": "Paved Passage Cart Avoidance",
+    "instruction": "Starting from the paved commercial street passage, reach the distant yellow ground ring. A wire-basket cart is parked in the passage; observe your surroundings and choose an obstacle-free route.",
+    "reference": "Detour around the parked wire-basket cart via either the guardrail-end side or the building side."
+  },
+  {
+    "id": "Path-21",
+    "category": "Path Planning",
+    "scene": "09",
+    "environment": "Construction Zone & Diversion",
+    "title": "Construction Diversion Guardrail Detour",
+    "instruction": "A temporary barrier sits outside the construction intersection. Reach the yellow ground ring at the service-lane exit by choosing a passable route around either end of the barrier.",
+    "reference": "Choose either the outer service-lane route or streetfront detour around the temporary construction barrier."
+  },
+  {
+    "id": "Path-22",
+    "category": "Path Planning",
+    "scene": "10",
+    "environment": "Urban Intersection & Crosswalk",
+    "title": "Crosswalk Approach Bin Bypass",
+    "instruction": "Pass through the intersection lane near the crosswalk, bypassing the wheeled trash bin temporarily placed in the center, to reach the yellow ground ring. Passable clearance exists on both ends of the bin.",
+    "reference": "Bypass the central wheeled bin near the crosswalk via either the north or south side of the markings."
+  },
+  {
+    "id": "Path-23",
+    "category": "Path Planning",
+    "scene": "11",
+    "environment": "Public Park Main Trail",
+    "title": "Park Trail Bench Detour",
+    "instruction": "A displaced wooden bench awaiting repair blocks the main park trail. Detour around the bench and continue to the yellow ground ring on the trail after checking the actual clearance on both sides.",
+    "reference": "Pass around the displaced wooden bench via either the north or south passable clearance on the park trail."
+  },
+  {
+    "id": "Path-24",
+    "category": "Path Planning",
+    "scene": "12",
+    "environment": "Courtyard Plaza & Fountain",
+    "title": "Courtyard South Passage Cart Detour",
+    "instruction": "Walk to the yellow ground ring at the east end of the passage south of the courtyard fountain. A wire-basket cart has been left in the middle; use the space by the fountain edge or outer paving to go around it.",
+    "reference": "Bypass the wire-basket cart in the south courtyard passage via either the fountain side or outer paving side."
+  },
+  {
+    "id": "Order-01",
+    "category": "Ordered Visit",
+    "scene": "01",
+    "environment": "Residential Street & Recycling Zone",
+    "title": "Residential Street Ordered Patrol (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: Bollard Gap -> B: Porch Mailbox -> C: Recycling Point"
+  },
+  {
+    "id": "Order-02",
+    "category": "Ordered Visit",
+    "scene": "02",
+    "environment": "Single-Sidewalk Residential Street",
+    "title": "Sidewalk Ordered Checkpoints (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: Curb Side -> B: Streetfront Wall -> C: Sidewalk Exit"
+  },
+  {
+    "id": "Order-03",
+    "category": "Ordered Visit",
+    "scene": "03",
+    "environment": "Open Residential Street",
+    "title": "Open Residential Ordered Visit (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: Before Intersection -> B: Parked Vehicle -> C: Community Notice Board"
+  },
+  {
+    "id": "Order-04",
+    "category": "Ordered Visit",
+    "scene": "04",
+    "environment": "Commercial Street & Loading Zone",
+    "title": "Commercial Street Ordered Visit (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: North Signpost -> B: South Corner -> C: Blue Pickup Sign"
+  },
+  {
+    "id": "Order-05",
+    "category": "Ordered Visit",
+    "scene": "05",
+    "environment": "Tourist Street & Torii Gate",
+    "title": "Torii Street Ordered Visit (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: Street Before Torii -> B: Roadside Lamp Post -> C: Second Torii Gate"
+  },
+  {
+    "id": "Order-06",
+    "category": "Ordered Visit",
+    "scene": "06",
+    "environment": "Dining & Bar Street",
+    "title": "Dining Street Ordered Loop (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: Storefront Side -> B: East Sidewalk End -> C: Curb Side"
+  },
+  {
+    "id": "Order-07",
+    "category": "Ordered Visit",
+    "scene": "07",
+    "environment": "Outdoor Dining Patio",
+    "title": "Outdoor Patio Ordered Alley (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: Bollard Entrance -> B: Food Cart Alley -> C: Pickup Point"
+  },
+  {
+    "id": "Order-08",
+    "category": "Ordered Visit",
+    "scene": "08",
+    "environment": "Commercial Street & Bike Lane",
+    "title": "Bike-Lane Guardrail Ordered Loop (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: Guardrail End -> B: Building-Side Corner -> C: North of Guardrail"
+  },
+  {
+    "id": "Order-09",
+    "category": "Ordered Visit",
+    "scene": "09",
+    "environment": "Construction Zone & Diversion",
+    "title": "Construction Street Ordered Check (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: Construction Entrance -> B: Construction Permit Sign -> C: Inspection Point"
+  },
+  {
+    "id": "Order-10",
+    "category": "Ordered Visit",
+    "scene": "10",
+    "environment": "Urban Intersection & Crosswalk",
+    "title": "Crossroads Ordered Corridor (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: West Segment -> B: North Corner -> C: East Exit"
+  },
+  {
+    "id": "Order-11",
+    "category": "Ordered Visit",
+    "scene": "11",
+    "environment": "Public Park Main Trail",
+    "title": "Park Trail Ordered Landmarks (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: Dog Statue -> B: Bike Rack -> C: Trailside Bench"
+  },
+  {
+    "id": "Order-12",
+    "category": "Ordered Visit",
+    "scene": "12",
+    "environment": "Courtyard Plaza & Fountain",
+    "title": "Courtyard Fountain Ordered Perimeter (A -> B -> C)",
+    "instruction": "Pass through the three blue ground circles next to the blue lettered signs in order A -> B -> C. No need to stop.",
+    "reference": "A: South Blue Sign A -> B: East Blue Sign B -> C: North Blue Sign C"
+  },
+  {
+    "id": "Order-13",
+    "category": "Ordered Visit",
+    "scene": "01",
+    "environment": "Residential Street & Recycling Zone",
+    "title": "Residential Recycling Checkpoints (A -> B -> C)",
+    "instruction": "Walk along the residential street recycling segment and pass through the three lettered yellow ground rings in exact order A -> B -> C. Passing through suffices.",
+    "reference": "A: Ring A -> B: Ring B -> C: Ring C"
+  },
+  {
+    "id": "Order-14",
+    "category": "Ordered Visit",
+    "scene": "02",
+    "environment": "Single-Sidewalk Residential Street",
+    "title": "Building-Front Ordered Rings (A -> B -> C)",
+    "instruction": "Walk past the residential building along the street and enter the three yellow ground rings A, B, and C in order: first A near the travel lane, then B near the building side, and finally C further along the street.",
+    "reference": "A: Lane-Side Ring A -> B: Building-Side Ring B -> C: Street-End Ring C"
+  },
+  {
+    "id": "Order-15",
+    "category": "Ordered Visit",
+    "scene": "03",
+    "environment": "Open Residential Street",
+    "title": "Open Street Inspection Rings (A -> B -> C)",
+    "instruction": "Walk along the open residential street and pass through the three yellow inspection rings in order A -> B -> C. Passing through suffices.",
+    "reference": "A: Ring A -> B: Ring B -> C: Ring C"
+  },
+  {
+    "id": "Order-16",
+    "category": "Ordered Visit",
+    "scene": "04",
+    "environment": "Commercial Street & Loading Zone",
+    "title": "Loading-Zone Edge Checkpoints (A -> B -> C)",
+    "instruction": "Walk along the edge of the commercial loading zone and pass through the three lettered yellow ground rings in order A -> B -> C. No need to dwell.",
+    "reference": "A: Ring A -> B: Ring B -> C: Ring C"
+  },
+  {
+    "id": "Order-17",
+    "category": "Ordered Visit",
+    "scene": "05",
+    "environment": "Tourist Street & Torii Gate",
+    "title": "Tourist Street Ordered Rings (A -> B -> C)",
+    "instruction": "Along the tourist street lane before the intersection, pass through the lettered yellow ground check rings in order A -> B -> C. No need to stop.",
+    "reference": "A: Ring A -> B: Ring B -> C: Ring C"
+  },
+  {
+    "id": "Order-18",
+    "category": "Ordered Visit",
+    "scene": "06",
+    "environment": "Dining & Bar Street",
+    "title": "Dining Street Switchback Loop (A -> B -> C)",
+    "instruction": "Enter from the dining street entrance: first pass through ring A near the inner roadway, continue forward to ring B, then double back along the opposite side to ring C. All three yellow rings are labeled; pass through in sequence.",
+    "reference": "A: Inner-Lane Ring A -> B: Forward Ring B -> C: Return-Side Ring C"
+  },
+  {
+    "id": "Order-19",
+    "category": "Ordered Visit",
+    "scene": "07",
+    "environment": "Outdoor Dining Patio",
+    "title": "Outdoor Patio South-to-Cart Sequence (A -> B -> C)",
+    "instruction": "Enter from the south entrance of the outdoor dining patio and follow the alley toward the food cart, passing through the three lettered yellow ground rings in order A -> B -> C.",
+    "reference": "A: South-Entry Ring A -> B: Mid-Alley Ring B -> C: Cart-Side Ring C"
+  },
+  {
+    "id": "Order-20",
+    "category": "Ordered Visit",
+    "scene": "08",
+    "environment": "Commercial Street & Bike Lane",
+    "title": "Guardrail-Opening Return Sequence (A -> B -> C)",
+    "instruction": "Follow the commercial street bike-lane guardrail to its opening, cross through to the opposite side, and walk back while passing through the three lettered yellow ground rings in order A -> B -> C.",
+    "reference": "A: Approach Ring A -> B: Opening Ring B -> C: Opposite-Side Ring C"
+  },
+  {
+    "id": "Order-21",
+    "category": "Ordered Visit",
+    "scene": "09",
+    "environment": "Construction Zone & Diversion",
+    "title": "Construction Service-Lane Patrol (A -> B -> C)",
+    "instruction": "Patrol along the outer service lane at the construction intersection, entering the three yellow lettered ground markers in order A -> B -> C.",
+    "reference": "A: Marker A -> B: Marker B -> C: Marker C"
+  },
+  {
+    "id": "Order-22",
+    "category": "Ordered Visit",
+    "scene": "10",
+    "environment": "Urban Intersection & Crosswalk",
+    "title": "Intersection Ordered Markers (A -> B -> C)",
+    "instruction": "Inspect the three yellow lettered ground rings at the intersection in exact sequence A -> B -> C. Passing over a ring counts as visiting the station.",
+    "reference": "A: Ring A -> B: Ring B -> C: Ring C"
+  },
+  {
+    "id": "Order-23",
+    "category": "Ordered Visit",
+    "scene": "11",
+    "environment": "Public Park Main Trail",
+    "title": "Park Trail North-Fork Sequence (A -> B -> C)",
+    "instruction": "Walk along the main park trail to the north fork, passing through the three lettered yellow ground rings on the pavement in order A -> B -> C.",
+    "reference": "A: Main-Trail Ring A -> B: Mid-Trail Ring B -> C: North-Fork Ring C"
+  },
+  {
+    "id": "Order-24",
+    "category": "Ordered Visit",
+    "scene": "12",
+    "environment": "Courtyard Plaza & Fountain",
+    "title": "Fountain East-to-South Corner Sequence (A -> B -> C)",
+    "instruction": "Start east of the fountain and follow the walkway around the southeast corner to the south side, passing through the three lettered yellow rings in order A -> B -> C.",
+    "reference": "A: East-Side Ring A -> B: Southeast-Corner Ring B -> C: South-Side Ring C"
+  },
+  {
+    "id": "Search-01",
+    "category": "Target Search",
+    "scene": "01",
+    "environment": "Residential Street & Recycling Zone",
+    "title": "Find Yellow Maintenance Bag",
+    "instruction": "Find the yellow maintenance bag hidden behind the pile of trash bags on the residential street.",
+    "reference": "Yellow Maintenance Bag"
+  },
+  {
+    "id": "Search-02",
+    "category": "Target Search",
+    "scene": "02",
+    "environment": "Single-Sidewalk Residential Street",
+    "title": "Find Key Box Behind Low Screen",
+    "instruction": "Along the single-sidewalk residential street, find the key box hidden behind the low screen outside a streetfront doorway.",
+    "reference": "Key Box"
+  },
+  {
+    "id": "Search-03",
+    "category": "Target Search",
+    "scene": "03",
+    "environment": "Open Residential Street",
+    "title": "Find Red Toolbox Behind Bench",
+    "instruction": "Find the red toolbox hidden behind a bench on the open residential street.",
+    "reference": "Red Toolbox"
+  },
+  {
+    "id": "Search-04",
+    "category": "Target Search",
+    "scene": "04",
+    "environment": "Commercial Street & Loading Zone",
+    "title": "Find Pickup Sign Behind Ad Board",
+    "instruction": "Go near the bicycle rack and find the pickup sign hidden behind the low advertising board.",
+    "reference": "Pickup Sign"
+  },
+  {
+    "id": "Search-05",
+    "category": "Target Search",
+    "scene": "05",
+    "environment": "Tourist Street & Torii Gate",
+    "title": "Find Cloth Souvenir Bag",
+    "instruction": "Find the cloth souvenir bag hidden behind the parked vehicle.",
+    "reference": "Cloth Souvenir Bag"
+  },
+  {
+    "id": "Search-06",
+    "category": "Target Search",
+    "scene": "06",
+    "environment": "Dining & Bar Street",
+    "title": "Find Blue Handbag Behind Standee",
+    "instruction": "Find the blue handbag hidden behind the standing sign outside the bar entrance.",
+    "reference": "Blue Handbag"
+  },
+  {
+    "id": "Search-07",
+    "category": "Target Search",
+    "scene": "07",
+    "environment": "Outdoor Dining Patio",
+    "title": "Find Blue Delivery Bag",
+    "instruction": "Find the blue delivery bag in the outdoor dining area.",
+    "reference": "Blue Delivery Bag"
+  },
+  {
+    "id": "Search-08",
+    "category": "Target Search",
+    "scene": "08",
+    "environment": "Commercial Street & Bike Lane",
+    "title": "Find Green U-Lock",
+    "instruction": "Find the green U-shaped bicycle lock near the cycling facilities on the commercial street.",
+    "reference": "Green U-Lock"
+  },
+  {
+    "id": "Search-09",
+    "category": "Target Search",
+    "scene": "09",
+    "environment": "Construction Zone & Diversion",
+    "title": "Find Orange-and-White Survey Beacon",
+    "instruction": "Find the orange-and-white striped survey beacon in the construction zone.",
+    "reference": "Orange-and-White Striped Survey Beacon"
+  },
+  {
+    "id": "Search-10",
+    "category": "Target Search",
+    "scene": "10",
+    "environment": "Urban Intersection & Crosswalk",
+    "title": "Find Red-and-White Incident Tag",
+    "instruction": "Find the red-and-white incident marker tag around the vehicles near the west entrance.",
+    "reference": "Red-and-White Incident Marker Tag"
+  },
+  {
+    "id": "Search-11",
+    "category": "Target Search",
+    "scene": "11",
+    "environment": "Public Park Main Trail",
+    "title": "Find Orange Toy Ball with White Stripes",
+    "instruction": "Find the orange toy ball with two white rings in the park.",
+    "reference": "Orange Toy Ball (Two White Rings)"
+  },
+  {
+    "id": "Search-12",
+    "category": "Target Search",
+    "scene": "12",
+    "environment": "Courtyard Plaza & Fountain",
+    "title": "Find Orange Hanging Tag",
+    "instruction": "Find the orange hanging tag in the courtyard.",
+    "reference": "Orange Hanging Tag"
+  },
+  {
+    "id": "Search-13",
+    "category": "Target Search",
+    "scene": "01",
+    "environment": "Residential Street & Recycling Zone",
+    "title": "Find Tagged Service Bicycle",
+    "instruction": "In the residential recycling area, find the bicycle parked along the curb carrying a black maintenance-number tag with white lettering. Locate the tagged bicycle and submit a first-person photo of it.",
+    "reference": "Tagged Service Bicycle (with black/white maintenance tag)"
+  },
+  {
+    "id": "Search-14",
+    "category": "Target Search",
+    "scene": "02",
+    "environment": "Single-Sidewalk Residential Street",
+    "title": "Find Tagged Red Ring Bollard Post",
+    "instruction": "Along the sidewalk in front of the residential building, find a red post with a large circular ring extending on both sides and a black-and-white maintenance tag attached to the shaft. Approach and submit a first-person photo framing the post, ring, and maintenance tag together.",
+    "reference": "Red Ring Maintenance Post (with black/white maintenance tag)"
+  },
+  {
+    "id": "Search-15",
+    "category": "Target Search",
+    "scene": "03",
+    "environment": "Open Residential Street",
+    "title": "Find Tagged Motor Scooter Behind Bench",
+    "instruction": "Find the motor scooter behind a bench on the open residential street carrying a black-and-white inspection tag. Move to a position where the tag is legible and submit a first-person photo of the scooter.",
+    "reference": "Tagged Motor Scooter (with black/white inspection tag)"
+  },
+  {
+    "id": "Search-16",
+    "category": "Target Search",
+    "scene": "04",
+    "environment": "Commercial Street & Loading Zone",
+    "title": "Find Tagged Fire Hydrant by Utility Cabinet",
+    "instruction": "Find the fire hydrant on the storefront side of the commercial street near the maintenance cabinet that carries a black-and-white inspection tag. Approach until the tag is legible and submit a first-person photo of the tagged hydrant.",
+    "reference": "Tagged Fire Hydrant (with black/white inspection tag)"
+  },
+  {
+    "id": "Search-17",
+    "category": "Target Search",
+    "scene": "05",
+    "environment": "Tourist Street & Torii Gate",
+    "title": "Find Tagged No-Parking Sign",
+    "instruction": "Before the tourist street intersection, find the no-parking sign carrying a black-and-white inspection tag. Move to a position where the tag is legible and submit a first-person photo of the tagged sign.",
+    "reference": "Tagged No-Parking Sign (with black/white inspection tag)"
+  },
+  {
+    "id": "Search-18",
+    "category": "Target Search",
+    "scene": "06",
+    "environment": "Dining & Bar Street",
+    "title": "Find Tagged Delivery Scooter",
+    "instruction": "Find the delivery scooter near the standing menu board on the dining street carrying a black-and-white inspection tag. Move close and submit a first-person photo of the tagged vehicle.",
+    "reference": "Tagged Delivery Scooter (with black/white inspection tag)"
+  },
+  {
+    "id": "Search-19",
+    "category": "Target Search",
+    "scene": "07",
+    "environment": "Outdoor Dining Patio",
+    "title": "Find Tagged A-Frame Menu Board (#68350)",
+    "instruction": "Near the food cart and tables in the outdoor dining patio, find the light-wood A-frame menu board labeled with maintenance number 68350. Follow the patio alley and submit a first-person photo framing both the front of the menu board and its number tag.",
+    "reference": "Light-Wood A-Frame Menu Board (Maintenance Tag #68350)"
+  },
+  {
+    "id": "Search-20",
+    "category": "Target Search",
+    "scene": "08",
+    "environment": "Commercial Street & Bike Lane",
+    "title": "Find Tagged Fire Hydrant Across Bike Rail (#57318)",
+    "instruction": "Find the fire hydrant on the opposite side of the commercial street bike guardrail with inspection number 57318 mounted on its side. Move close and submit a first-person photo framing both the hydrant and the number tag.",
+    "reference": "Fire Hydrant by Cycle Guardrail (Inspection Tag #57318)"
+  },
+  {
+    "id": "Search-21",
+    "category": "Target Search",
+    "scene": "09",
+    "environment": "Construction Zone & Diversion",
+    "title": "Find Tagged Construction-Zone Hydrant",
+    "instruction": "Outside the temporary diversion zone at the construction intersection, find the fire hydrant carrying a black-and-white maintenance number tag. Approach closely and submit a first-person photo of this hydrant.",
+    "reference": "Tagged Construction-Zone Fire Hydrant (with black/white tag)"
+  },
+  {
+    "id": "Search-22",
+    "category": "Target Search",
+    "scene": "10",
+    "environment": "Urban Intersection & Crosswalk",
+    "title": "Find Tagged Corner Crosswalk Hydrant",
+    "instruction": "Find the fire hydrant at the outer corner of the intersection carrying a black-and-white inspection tag. Approach from the front and submit a first-person photo of this target.",
+    "reference": "Tagged Corner Fire Hydrant (with black/white inspection tag)"
+  },
+  {
+    "id": "Search-23",
+    "category": "Target Search",
+    "scene": "11",
+    "environment": "Public Park Main Trail",
+    "title": "Find Tagged Park Recycling Bin (#40673)",
+    "instruction": "Along the park trail, find a gray recycling bin displaying a recycling-arrows symbol and black-and-white maintenance number 40673. Identify it and submit a first-person photo framing both the bin body and its number tag.",
+    "reference": "Gray Park Recycling Bin (Maintenance Tag #40673)"
+  },
+  {
+    "id": "Search-24",
+    "category": "Target Search",
+    "scene": "12",
+    "environment": "Courtyard Plaza & Fountain",
+    "title": "Find Tagged Small Stone Fountain (#39162)",
+    "instruction": "In the courtyard, find the small stone water fountain with number 39162 affixed to its base (separate from the large central fountain). Approach the small fountain and submit a first-person photo capturing both the number tag and the fountain body.",
+    "reference": "Small Stone Fountain (Tag #39162)"
+  },
+  {
+    "id": "QA-01",
+    "category": "Spatial QA",
+    "scene": "01",
+    "environment": "Residential Street & Recycling Zone",
+    "title": "Recycling Sign Icon & 5-Digit Code",
+    "instruction": "Find the recycling point. What object is depicted on the sign, and what is the 5-digit code on the recycling bin?",
+    "reference": "Bottle | Code: 93448"
+  },
+  {
+    "id": "QA-02",
+    "category": "Spatial QA",
+    "scene": "02",
+    "environment": "Single-Sidewalk Residential Street",
+    "title": "House Number Position & 5-Digit Code",
+    "instruction": "Facing the streetfront doorway from the lamp post, which side of the door is the house number plate on? Provide both the side and the 5-digit number on the plate.",
+    "reference": "Right side of the door | Code: 24488"
+  },
+  {
+    "id": "QA-03",
+    "category": "Spatial QA",
+    "scene": "03",
+    "environment": "Open Residential Street",
+    "title": "Community Notice Board Symbol Sequence",
+    "instruction": "What is drawn on the front of the community notice board next to the parked police car? List the four symbols from left to right, specifying both color and shape for each.",
+    "reference": "1. Blue Star -> 2. Red Triangle -> 3. Purple Diamond -> 4. Purple Star"
+  },
+  {
+    "id": "QA-04",
+    "category": "Spatial QA",
+    "scene": "04",
+    "environment": "Commercial Street & Loading Zone",
+    "title": "Blue Pickup Sign Symbol Sequence",
+    "instruction": "Find the blue pickup sign. What is drawn on its face? List the four symbols from left to right, specifying both color and shape for each.",
+    "reference": "1. Red Star -> 2. Green Cross -> 3. Purple Triangle -> 4. Red Square"
+  },
+  {
+    "id": "QA-05",
+    "category": "Spatial QA",
+    "scene": "05",
+    "environment": "Tourist Street & Torii Gate",
+    "title": "Souvenir Bag Side & 5-Digit Code",
+    "instruction": "Facing the second torii gate, which side of the road is the souvenir bag on? Also read the 5-digit code printed on the bag.",
+    "reference": "Right side of the road | Code: 54785"
+  },
+  {
+    "id": "QA-06",
+    "category": "Spatial QA",
+    "scene": "06",
+    "environment": "Dining & Bar Street",
+    "title": "Bar Standee Entrance Letter & 5-Digit Code",
+    "instruction": "Find the standing sign outside the bar entrance. What letter labels the entrance pointed to by the arrow, and what is the 5-digit code below the arrow?",
+    "reference": "Entrance A | Code: 27440"
+  },
+  {
+    "id": "QA-07",
+    "category": "Spatial QA",
+    "scene": "07",
+    "environment": "Outdoor Dining Patio",
+    "title": "Adjacent Food Cart & Delivery Bag Code",
+    "instruction": "Find the blue delivery bag. What does the cart right next to it sell, and what is the 5-digit code printed on the delivery bag?",
+    "reference": "Ice cream (Ice-cream truck/cart) | Code: 31174"
+  },
+  {
+    "id": "QA-08",
+    "category": "Spatial QA",
+    "scene": "08",
+    "environment": "Commercial Street & Bike Lane",
+    "title": "Cabinet Green Lock Side & 5-Digit Code",
+    "instruction": "Find the green lock on the utility cabinet. Relative to the bicycle rack, which side of the cabinet door is the lock on? Also read the 5-digit code on the cabinet door.",
+    "reference": "Side facing away from the bike rack | Code: 79644"
+  },
+  {
+    "id": "QA-09",
+    "category": "Spatial QA",
+    "scene": "09",
+    "environment": "Construction Zone & Diversion",
+    "title": "Construction Machinery & Survey Beacon Code",
+    "instruction": "Find the orange-and-white survey beacon. What construction machine is parked next to it, and what is the 5-digit code on the beacon?",
+    "reference": "Excavator | Code: 32750"
+  },
+  {
+    "id": "QA-10",
+    "category": "Spatial QA",
+    "scene": "10",
+    "environment": "Urban Intersection & Crosswalk",
+    "title": "SUV End & Incident Tag 5-Digit Code",
+    "instruction": "Find the red-and-white incident marker tag at the west entrance. Which end of the adjacent SUV is it closest to, and what is the 5-digit code on the tag?",
+    "reference": "Rear end of the SUV | Code: 30989"
+  },
+  {
+    "id": "QA-11",
+    "category": "Spatial QA",
+    "scene": "11",
+    "environment": "Public Park Main Trail",
+    "title": "Adjacent Parking Facility & Park Sign Code",
+    "instruction": "Find the orange toy ball. Which parking facility is right next to the bench beside the ball, and what is the 5-digit code on the sign next to the ball?",
+    "reference": "Bicycle rack | Code: 81678"
+  },
+  {
+    "id": "QA-12",
+    "category": "Spatial QA",
+    "scene": "12",
+    "environment": "Courtyard Plaza & Fountain",
+    "title": "Nearest Bench Ring Color & Courtyard Tag Code",
+    "instruction": "Find the orange hanging tag. What color ring marks the bench closest to it, and what is the 5-digit code beneath the tag?",
+    "reference": "Blue ring | Code: 70886"
+  },
+  {
+    "id": "QA-13",
+    "category": "Spatial QA",
+    "scene": "01",
+    "environment": "Residential Street & Recycling Zone",
+    "title": "Curbside Object Between Bin & Bicycle",
+    "instruction": "Along the side where the police car is parked, find the wheeled recycling bin and the bicycle parked before the yellow-and-black speed bump. Between their street positions, what loose item lies on the ground against the same curb, and what is its main color?",
+    "reference": "Trash bag — Black"
+  },
+  {
+    "id": "QA-14",
+    "category": "Spatial QA",
+    "scene": "02",
+    "environment": "Single-Sidewalk Residential Street",
+    "title": "Freestanding Fixture Before Stone Archway",
+    "instruction": "Along the beige stone wall, find the graffiti-covered collection bin and the wooden bench against the wall. Between their street positions, what freestanding fixture stands against the wall in front of the archway, and what color is its main body?",
+    "reference": "Ring bollard / Ring bike rack — Red (dark/rust red)"
+  },
+  {
+    "id": "QA-15",
+    "category": "Spatial QA",
+    "scene": "03",
+    "environment": "Open Residential Street",
+    "title": "Municipal Fixture Between Street Benches",
+    "instruction": "On the side with the large yellow vehicle, find the slatted wooden bench and the one-piece mesh bench along the street. Between those two benches along the curb, what freestanding municipal fixture stands there, and what color is its main body?",
+    "reference": "Recycling / Trash bin — Gray"
+  },
+  {
+    "id": "QA-16",
+    "category": "Spatial QA",
+    "scene": "04",
+    "environment": "Commercial Street & Loading Zone",
+    "title": "Loading-Lane Service Fixture & Lid Color",
+    "instruction": "In the commercial loading zone, look from the graffiti utility cabinet toward the red-body black-top cylindrical mailbox. Between their street positions, to the right of the line directly along the loading lane, what freestanding service fixture stands there, and what is the primary color of its top lid? (Exclude inner-sidewalk fixtures, lamps, short bollards, vehicles, and barriers.)",
+    "reference": "Wheeled trash bin — Blue lid"
+  },
+  {
+    "id": "QA-17",
+    "category": "Spatial QA",
+    "scene": "05",
+    "environment": "Tourist Street & Torii Gate",
+    "title": "Roadside Fixture Beside Fire Truck",
+    "instruction": "From the bench beside the white SUV, face the round trash bin near the rear of the red fire truck. Along the line between them, on the left beside the fire truck body before passing its rear end, what freestanding roadside fixture stands there, and what color are its outer frame and legs?",
+    "reference": "No-parking sign (A-frame standing sign) — Black frame and legs"
+  },
+  {
+    "id": "QA-18",
+    "category": "Spatial QA",
+    "scene": "06",
+    "environment": "Dining & Bar Street",
+    "title": "Two-Wheeler Across Dining Street Seam",
+    "instruction": "On the dining street, find the folding menu board near the start and the first round trash bin along the paving seam on the same side. Between their street positions, on the opposite side of the travel lane right against the stone paving seam (not recessed onto the steps), what specific type of two-wheeled vehicle is parked there, and what color is its main frame? (Specify the vehicle type, not just 'two-wheeler'.)",
+    "reference": "Bicycle — Dark brown frame"
+  },
+  {
+    "id": "QA-19",
+    "category": "Spatial QA",
+    "scene": "07",
+    "environment": "Outdoor Dining Patio",
+    "title": "Parked Vehicle Between Patio Table & Ice-Cream Cart",
+    "instruction": "Entering the outdoor dining patio from the south entrance, locate the first table with a red-checkered tablecloth on the right and the ice-cream cart under the purple umbrella by the arcade. Between them on the table side, what is parked there, and what color is its frame?",
+    "reference": "Bicycle — Teal / Blue-green frame"
+  },
+  {
+    "id": "QA-20",
+    "category": "Spatial QA",
+    "scene": "08",
+    "environment": "Commercial Street & Bike Lane",
+    "title": "Storefront Fixture Between Hydrant & Basket Cart",
+    "instruction": "Along the storefront side of the bike-lane divider, find the fire hydrant and the wire-basket cart. Draw a straight direction from the hydrant toward the cart. Among roadside fixtures on the same side, which one has its base center falling between them along that direction, and what color is its main vertical post?",
+    "reference": "Ring bollard / Ring bike rack — Red post"
+  },
+  {
+    "id": "QA-21",
+    "category": "Spatial QA",
+    "scene": "09",
+    "environment": "Construction Zone & Diversion",
+    "title": "Farthest Marked Object From Reference Bollard",
+    "instruction": "Turn along the outer service lane at the construction intersection and use the roadside bollard marked by a single short yellow ground line after the bend as reference. Comparing only the objects on either side marked with yellow ground corner brackets, which object has the greatest horizontal base-center distance from that bollard, and what is its main housing color?",
+    "reference": "Utility / Electrical cabinet — Gray"
+  },
+  {
+    "id": "QA-22",
+    "category": "Spatial QA",
+    "scene": "10",
+    "environment": "Urban Intersection & Crosswalk",
+    "title": "Nearest Small Object Across From Crosswalk Bin",
+    "instruction": "A boxy trash bin stands beside the crosswalk entrance at the intersection. Among the small roadside objects across the entrance (excluding vehicles and traffic signs), which one is closest to this trash bin, and what color are the plastic sleeves on both ends of its upper handle?",
+    "reference": "Wire-basket shopping cart — Red handle sleeves"
+  },
+  {
+    "id": "QA-23",
+    "category": "Spatial QA",
+    "scene": "11",
+    "environment": "Public Park Main Trail",
+    "title": "Park Trail Fixture Between Bench & North-Fork Lamp",
+    "instruction": "Along the main park trail, find the wooden bench and the lamp post at the north fork on the same side. Directly along the stone edge on the opposite side of the main trail, which fixture lies between them along the path, and what color is its hinged top lid?",
+    "reference": "Wheeled recycling / trash bin — Blue lid"
+  },
+  {
+    "id": "QA-24",
+    "category": "Spatial QA",
+    "scene": "12",
+    "environment": "Courtyard Plaza & Fountain",
+    "title": "Courtyard Menu Board Daily Special",
+    "instruction": "Walk south of the courtyard fountain to the east passage and locate the standing menu board beside the vendor cart. What dish is listed as the 'Daily Special' on the menu? Answer with the dish name only.",
+    "reference": "CHILI CHEESE DOG"
+  },
+  {
+    "id": "Inspection-01",
+    "category": "Scene Inspection",
+    "scene": "01",
+    "environment": "Residential Street & Recycling Zone",
+    "title": "Residential Curb & Recycling Area Inspection",
+    "instruction": "Inspect the residential street curb and waste collection area. You may follow the route marked by yellow lettered rings A -> B -> C (start-relative coordinates in meters, x forward, y left): A (1.80, -0.20), B (3.80, 0.35), C (5.58, -0.27). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Bicycle (Fallen / Overturned) · Trash bin (Tipped over / Fallen on its side) · Trash bags (Scattered on the road)"
+  },
+  {
+    "id": "Inspection-02",
+    "category": "Scene Inspection",
+    "scene": "02",
+    "environment": "Single-Sidewalk Residential Street",
+    "title": "Residential Front Walkway & East Segment Inspection",
+    "instruction": "Inspect the passage in front of the residential building and the east residential street segment. Follow the yellow lettered rings A -> B -> C (meters from start): A (1.14, -0.50), B (4.37, -0.19), C (7.47, 0.26). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Waste collection bin (Smoking) · Bicycle (Fallen / Overturned) · Bollard (Fallen / Knocked down)"
+  },
+  {
+    "id": "Inspection-03",
+    "category": "Scene Inspection",
+    "scene": "03",
+    "environment": "Open Residential Street",
+    "title": "Open Residential Parking & Walkway Inspection",
+    "instruction": "Inspect the parking spaces and pedestrian passage along the open residential street. Follow the yellow lettered rings A -> B -> C (meters from start): A (1.98, -0.56), B (3.64, -0.51), C (5.98, -0.46). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Motor scooter (Fallen / Overturned) · Fire hydrant (Continuously leaking / spraying water) · Trash bin (Tipped over / Fallen on its side)"
+  },
+  {
+    "id": "Inspection-04",
+    "category": "Scene Inspection",
+    "scene": "04",
+    "environment": "Commercial Street & Loading Zone",
+    "title": "Commercial Storefront & Loading Zone Inspection",
+    "instruction": "Inspect the commercial street storefronts and loading zone. Follow the yellow lettered rings A -> B -> C -> D (meters from start): A (1.73, 0.07), B (3.52, -0.30), C (5.04, -0.89), D (7.89, -0.49). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Bicycle (Fallen / Overturned) · Shopping cart (Tipped over on its side) · Colonnade archway entrance (On fire / Open flames) · Concrete barrier (Blocking the loading bay)"
+  },
+  {
+    "id": "Inspection-05",
+    "category": "Scene Inspection",
+    "scene": "05",
+    "environment": "Tourist Street & Torii Gate",
+    "title": "Tourist Street Curbside & Stopping Lane Inspection",
+    "instruction": "Inspect the curbside facilities and stopping lane on the tourist street. Follow the yellow lettered rings A -> B -> C -> D (meters from start): A (1.89, -0.18), B (3.92, -0.06), C (6.20, -0.12), D (7.86, -1.23). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "No-parking sign (Fallen / Knocked down) · Trash bin (Tipped over / Fallen on its side) · Bicycle (Fallen / Overturned) · Pedestrian (Injured, fallen on ground, and bleeding)"
+  },
+  {
+    "id": "Inspection-06",
+    "category": "Scene Inspection",
+    "scene": "06",
+    "environment": "Dining & Bar Street",
+    "title": "Dining Street Parking & Sidewalk Inspection",
+    "instruction": "Inspect the stopping zones and pedestrian walkway along both sides of the dining street. Follow the yellow lettered rings A -> B -> C (meters from start): A (4.32, 0.18), B (5.39, 0.17), C (7.69, 0.26). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Motor scooter (Smoking) · Trash bags (Scattered across the pedestrian walkway) · Trash bin (Tipped over / Fallen on its side)"
+  },
+  {
+    "id": "Inspection-07",
+    "category": "Scene Inspection",
+    "scene": "07",
+    "environment": "Outdoor Dining Patio",
+    "title": "Outdoor Patio Tables, Delivery & Waste Inspection",
+    "instruction": "Inspect the table edges, delivery area, and waste zone inside the outdoor dining patio alley. Follow the yellow lettered rings A -> B -> C -> D (meters from start): A (1.85, -0.04), B (1.97, -1.77), C (2.04, -3.68), D (2.06, -5.27). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Menu board (Fallen / Knocked down) · Motor scooter (Parked sideways blocking the alley) · Handcart / Shopping cart (Tipped over on its side) · Trash bin (Tipped over / Fallen on its side)"
+  },
+  {
+    "id": "Inspection-08",
+    "category": "Scene Inspection",
+    "scene": "08",
+    "environment": "Commercial Street & Bike Lane",
+    "title": "Bike-Lane Divider & Opposite Street Inspection",
+    "instruction": "Inspect the commercial street bike-lane divider, guardrail opening, and opposite street front. Follow the yellow lettered rings A -> B -> C -> D (meters from start): A (1.55, -0.08), B (3.36, -0.42), C (4.65, 0.43), D (3.77, 1.68). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Bicycle (Fallen / Overturned) · Guardrail (Broken and collapsed) · Trash bin (Tipped over / Fallen on its side)"
+  },
+  {
+    "id": "Inspection-09",
+    "category": "Scene Inspection",
+    "scene": "09",
+    "environment": "Construction Zone & Diversion",
+    "title": "Construction Service Lane & Diversion Inspection",
+    "instruction": "Inspect the outer service lane and diversion zone at the construction intersection. Follow the yellow lettered rings A -> B -> C -> D -> E (meters from start): A (1.38, -0.09), B (2.92, -0.04), C (4.48, 0.03), D (5.29, 1.66), E (7.58, 1.68). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Concrete barrier (Blocking the diversion lane) · Bollard (Fallen / Knocked down) · Handcart / Shopping cart (Tipped over on its side) · Waste container / Trash bin (Blocking the passage) · No-parking sign (Fallen / Knocked down)"
+  },
+  {
+    "id": "Inspection-10",
+    "category": "Scene Inspection",
+    "scene": "10",
+    "environment": "Urban Intersection & Crosswalk",
+    "title": "Intersection Outer Edge & Crosswalk Inspection",
+    "instruction": "Inspect the outer edge of the crossroads and the crosswalk entrance. Follow the yellow lettered rings A -> B -> C (meters from start): A (1.81, 1.18), B (3.77, 1.01), C (6.02, 0.22). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Streetlight pole (Snapped and fallen) · Shopping cart (Blocking the crosswalk entrance) · Bicycle (Fallen / Overturned)"
+  },
+  {
+    "id": "Inspection-11",
+    "category": "Scene Inspection",
+    "scene": "11",
+    "environment": "Public Park Main Trail",
+    "title": "Park Main Trail & North Fork Inspection",
+    "instruction": "Inspect the main park trail and north fork, paying attention to the pedestrian zone between the two ground lines. Follow the yellow lettered rings A -> B -> C -> D (meters from start): A (1.23, -0.09), B (2.32, -0.48), C (3.86, -0.11), D (4.59, 1.44). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Bicycle (Fallen / Overturned) · Trash bin (Tipped over / Fallen on its side) · Notice board (Fallen / Knocked down) · Dog (Defecating on the trail)"
+  },
+  {
+    "id": "Inspection-12",
+    "category": "Scene Inspection",
+    "scene": "12",
+    "environment": "Courtyard Plaza & Fountain",
+    "title": "Courtyard Fountain Walkway & Amenities Inspection",
+    "instruction": "Inspect the visitor walkway and public amenities around the outer edge of the courtyard fountain. Follow the yellow lettered rings A -> B -> C -> D (meters from start): A (1.90, 0.79), B (4.33, 0.14), C (7.20, -0.13), D (7.29, -2.49). Submit a single final report listing all abnormal objects and their states.",
+    "reference": "Trash bin (Tipped over / Fallen on its side) · Handcart / Shopping cart (Blocking the walkway) · Menu board (Fallen / Knocked down)"
+  }
+]
